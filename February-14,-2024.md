@@ -8,3 +8,7 @@ konwledge 1.the difference between strlen() and sizeof().
 sizeof() get the array size of all space, however strlen() only get the amount of space we use and don't contain '\0'.
 
 
+knowledge 2.the methods and considerations for initializing arrays
+* we can represent this with a comma-separated list.But this method can only be used during initialization.
+* we can't use one array header to assign values to another array.However,we can use its members to individually assign values to the members of another array.
+* the value of array header can't be changed,but we can use it to represent some values.
